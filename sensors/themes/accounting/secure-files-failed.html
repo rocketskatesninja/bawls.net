@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Client portal | {{site_name}}</title>
+<meta name="description" content="Sign in to the {{site_name}} client portal.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=736018c4f7">
+<script src="/assets/site.js?v=114aeaa3ae" defer></script>
+</head>
+<body>
+<main id="main" class="vault">
+  <div class="vault-info">
+    <a class="brand" href="/"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="4" y="3" width="22" height="24" rx="2" fill="#fff" stroke="#34408a" stroke-width="2"/><path d="M9 3v24" stroke="#c8443a" stroke-width="1.6"/><path d="M12 10h10M12 15h10M12 20h6" stroke="#34408a" stroke-width="2"/></svg><span class="brand-text"><strong>{{site_name}}</strong><small>Accounting and tax</small></span></a>
+    <h2>Your documents, kept safe</h2>
+    <ul><li>Upload tax documents securely</li><li>Review and sign your return</li><li>Download past returns</li><li>Pay your invoice</li></ul>
+  </div>
+  <div class="vault-main">
+    <form method="post" action="/secure-files" data-demo>
+      <h1>Client portal</h1>
+      <p class="sub">Sign in to exchange documents with your accountant.</p>
+      <p class="form-msg" role="alert">That email and password don't match a client account. Check them and&nbsp;try&nbsp;again.</p>
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="username" required>
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" required>
+      <button class="btn" type="submit">Sign in</button>
+      <p class="vault-help">New client, or locked out? Call the office on <a class="nowrap" href="tel:+18885550172">1-888-555-0172</a>.</p>
+    </form>
+  </div>
+</main>
+</body>
+</html>

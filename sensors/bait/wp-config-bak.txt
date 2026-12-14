@@ -1,0 +1,11 @@
+<?php
+/**
+ * The base configuration for WordPress
+ */
+define( 'DB_NAME', '{{slug}}_wp' );
+define( 'DB_USER', '{{db_user}}' );
+define( 'DB_PASSWORD', '{{wp_password}}' );
+define( 'DB_HOST', 'localhost' );
+define( 'AUTH_KEY', 'put your unique phrase here' );
+$table_prefix = 'wp_';
+define( 'WP_DEBUG', false );

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Control panel | {{site_name}}</title>
+<meta name="description" content="Sign in to the {{site_name}} control panel.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=52d9e6ca27">
+<script src="/assets/site.js?v=114aeaa3ae" defer></script>
+</head>
+<body>
+<main id="main" class="panel-page">
+  <a class="brand" href="/"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="3" y="4" width="24" height="9" rx="2" fill="#f2a93b"/><rect x="3" y="17" width="24" height="9" rx="2" fill="#f2a93b"/><circle cx="8" cy="8.5" r="1.6" fill="#102a2e"/><circle cx="8" cy="21.5" r="1.6" fill="#102a2e"/><path d="M13 8.5h9M13 21.5h9" stroke="#102a2e" stroke-width="1.6"/></svg><span>{{site_name}}</span></a>
+  <form class="panel-box" method="post" action="/panel" data-demo>
+    <h1>Control panel</h1>
+    <p class="sub">Manage your sites, email, domains and billing.</p>
+    <p class="form-msg" role="alert">The username or password is incorrect. After 5 failed attempts the account is locked for&nbsp;15&nbsp;minutes.</p>
+    <label for="user">Username or email</label>
+    <input id="user" name="username" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" autocomplete="current-password" required>
+    <button class="btn" type="submit">Sign in</button>
+  </form>
+  <nav class="panel-links" aria-label="Help"><a class="ok" href="/status">All services running normally</a><a href="/help">Help articles</a><a href="/contact">Forgotten your password?</a></nav>
+</main>
+</body>
+</html>

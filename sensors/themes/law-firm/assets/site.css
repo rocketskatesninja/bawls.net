@@ -1,0 +1,117 @@
+@font-face { font-family: "Libre Caslon Text"; src: url(/assets/fonts/libre-caslon-text-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Libre Caslon Text"; src: url(/assets/fonts/libre-caslon-text-700.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+
+:root {
+  --paper: #fff; --ink: #1d1b20; --muted: #5f5a62; --rule: #e2dde0; --tint: #f7f2f3;
+  --ox: #7a2330; --ox-deep: #5c1823;
+  --serif: "Libre Caslon Text", Georgia, "Times New Roman", serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.75 var(--serif); }
+h1, h2, h3 { font-weight: 400; line-height: 1.2; margin: 0 0 .55em; text-wrap: balance; }
+h1 { font-size: clamp(2rem, 3.8vw, 3rem); }
+h2 { font-size: clamp(1.5rem, 2.4vw, 1.9rem); }
+h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: .3em; }
+p { margin: 0 0 1.1em; text-wrap: pretty; }
+a { color: var(--ox); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { color: var(--ox-deep); text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--ox); outline-offset: 3px; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+.skip { position: absolute; left: -999px; top: 8px; }
+.skip:focus { left: 12px; z-index: 10; background: var(--paper); padding: 8px 12px; }
+.nowrap { white-space: nowrap; }
+
+/* Letterhead */
+.letterhead { border-top: 5px solid var(--ox); text-align: center; }
+.firm { display: block; padding: 34px 0 6px; color: var(--ink); text-decoration: none; font-size: clamp(1.7rem, 3.4vw, 2.5rem); line-height: 1.15; letter-spacing: .01em; text-wrap: balance; overflow-wrap: anywhere; }
+.firm:hover { color: var(--ink); }
+.firm-line { margin: 0 0 22px; color: var(--muted); font-size: 1rem; }
+.letterhead nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 30px; padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.letterhead nav a { color: var(--ink); text-decoration: none; white-space: nowrap; }
+.letterhead nav a:hover, .letterhead nav a[aria-current="page"] { color: var(--ox); text-decoration: underline; }
+.letterhead nav .portal-link { display: inline-flex; align-items: center; gap: 6px; color: var(--ox); }
+@media (max-width: 600px) { .firm { padding-top: 26px; } .letterhead nav { gap: 4px 20px; justify-content: flex-start; padding-left: 24px; padding-right: 24px; } }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 22px;
+  border: 1px solid var(--ox); border-radius: 2px; background: var(--ox); color: #fff;
+  font: 400 1rem/1 var(--serif); text-decoration: none; white-space: nowrap; cursor: pointer; }
+.btn:hover { background: var(--ox-deep); border-color: var(--ox-deep); color: #fff; }
+.btn.plain { background: transparent; color: var(--ox); }
+.btn.plain:hover { background: var(--tint); color: var(--ox-deep); }
+
+/* Home */
+.opening { padding: 64px 0 72px; }
+.opening-in { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 72px; align-items: start; }
+.opening .lede { font-size: 1.2rem; color: var(--muted); max-width: 30em; }
+.call { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin-top: 30px; }
+.call .tel { font-size: 1.35rem; color: var(--ink); text-decoration: none; }
+.first { margin: 0; padding: 28px 30px 10px; background: var(--tint); border-top: 3px solid var(--ox); }
+.first h2 { font-size: 1.3rem; margin-bottom: .9em; }
+.first ol { margin: 0; padding: 0; list-style: none; counter-reset: s; }
+.first li { position: relative; padding: 0 0 20px 44px; counter-increment: s; }
+.first li::before { content: counter(s); position: absolute; left: 0; top: -1px; width: 28px; height: 28px; display: grid; place-items: center;
+  border: 1px solid var(--ox); border-radius: 50%; color: var(--ox); font-size: .95rem; line-height: 1; }
+.first strong { display: block; font-weight: 700; }
+.first span { color: var(--muted); }
+@media (max-width: 860px) { .opening { padding: 44px 0 56px; } .opening-in { grid-template-columns: minmax(0, 1fr); gap: 44px; } }
+.areas-band { padding: 64px 0; border-top: 1px solid var(--rule); }
+.areas-band > .wrap > h2 { text-align: center; margin-bottom: 1.2em; }
+.areas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 64px; margin: 0; padding: 0; list-style: none; }
+.areas li { padding: 20px 0; border-top: 1px solid var(--rule); }
+.areas a { font-size: 1.3rem; text-decoration: none; }
+.areas a:hover { text-decoration: underline; }
+.areas p { margin: 4px 0 0; color: var(--muted); }
+@media (max-width: 760px) { .areas { grid-template-columns: minmax(0, 1fr); } }
+.charge { padding: 64px 0 72px; background: var(--tint); }
+.charge-in { max-width: 44em; margin: 0 auto; text-align: center; }
+.charge p { color: var(--muted); font-size: 1.1rem; }
+
+/* Inner pages: a reading column */
+.leaf { padding: 56px 0 88px; }
+.leaf-in { max-width: 44em; margin: 0 auto; }
+.leaf-in > h1 { text-align: center; }
+.leaf-in > .standfirst { text-align: center; color: var(--muted); font-size: 1.15rem; margin-bottom: 2.4em; padding-bottom: 1.6em; border-bottom: 1px solid var(--rule); }
+.leaf h2 { margin-top: 1.6em; }
+.leaf ul { padding-left: 1.2em; }
+.leaf li + li { margin-top: .3em; }
+.contents { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 0 0 2em; padding: 0; list-style: none; justify-content: center; }
+.area { padding-top: 1.4em; margin-top: 1.4em; border-top: 1px solid var(--rule); }
+.area h2 { margin-top: 0; }
+table.fees { width: 100%; border-collapse: collapse; margin: 0 0 1.5em; }
+.fees th, .fees td { text-align: left; padding: 12px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.fees th { font-weight: 400; color: var(--muted); font-size: .95rem; }
+.fees td:last-child, .fees th:last-child { text-align: right; padding-left: 20px; white-space: nowrap; }
+.lines { margin: 0; }
+.lines div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 24px; padding: 16px 0; border-bottom: 1px solid var(--rule); }
+.lines dt { font-weight: 700; }
+.lines dd { margin: 0; text-align: right; }
+.lines .note { grid-column: 1 / -1; color: var(--muted); text-align: left; }
+@media (max-width: 520px) { .lines div { grid-template-columns: minmax(0, 1fr); } .lines dd { text-align: left; } }
+
+/* Footer */
+.foot { border-top: 1px solid var(--rule); padding: 40px 0 36px; font-size: .95rem; color: var(--muted); }
+.foot-in { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px 40px; }
+.foot nav { display: flex; flex-wrap: wrap; gap: 6px 22px; }
+.foot a { color: var(--muted); }
+.notice { margin: 24px 0 0; max-width: 62em; font-size: .9rem; }
+
+/* Client portal sign-in */
+.portal-page { min-height: 100vh; display: flex; flex-direction: column; background: var(--tint); }
+.portal-page .letterhead { background: var(--paper); }
+.portal-main { flex: 1; display: grid; place-items: center; padding: 48px 20px 64px; }
+.portal-box { width: min(100%, 420px); padding: 34px 32px 30px; background: var(--paper); border: 1px solid var(--rule); border-top: 3px solid var(--ox); }
+.portal-box h1 { font-size: 1.8rem; text-align: center; margin-bottom: .25em; }
+.portal-box .sub { text-align: center; color: var(--muted); margin-bottom: 6px; }
+label { display: block; margin: 16px 0 6px; font-size: .95rem; }
+input[type=email], input[type=password] { width: 100%; min-height: 46px; padding: 0 12px; border: 1px solid #b9b2b6; border-radius: 2px;
+  background: #fff; font: 400 1rem var(--serif); color: var(--ink); }
+input:focus { border-color: var(--ox); outline: 2px solid #ead7da; }
+.portal-box button { width: 100%; margin-top: 24px; }
+.form-msg { margin: 14px 0 0; padding: 12px 14px; background: #f8e6e8; color: var(--ox-deep); border-left: 3px solid var(--ox); }
+.portal-help { margin: 22px 0 0; text-align: center; color: var(--muted); font-size: .95rem; }
+
+/* Errors */
+.oops { padding: 88px 0 120px; text-align: center; }
+.oops p { max-width: 34em; margin: 0 auto; color: var(--muted); font-size: 1.1rem; }

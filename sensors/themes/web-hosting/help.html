@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help articles | {{site_name}}</title>
+<meta name="description" content="Help with domains, email, SFTP, backups, certificates and PHP at {{site_name}}.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=52d9e6ca27">
+<script src="/assets/site.js?v=114aeaa3ae" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="3" y="4" width="24" height="9" rx="2" fill="#f2a93b"/><rect x="3" y="17" width="24" height="9" rx="2" fill="#f2a93b"/><circle cx="8" cy="8.5" r="1.6" fill="#102a2e"/><circle cx="8" cy="21.5" r="1.6" fill="#102a2e"/><path d="M13 8.5h9M13 21.5h9" stroke="#102a2e" stroke-width="1.6"/></svg><span>{{site_name}}</span></a>
+    <nav class="links" aria-label="Main"><a href="/plans">Plans</a><a href="/status">Status</a><a href="/help" aria-current="page">Help</a><a href="/about">About</a></nav>
+    <div class="top-actions"><a class="btn line sm sales" href="/contact">Contact sales</a><a class="btn sm" href="/panel">Control panel</a></div>
+  </div>
+</header>
+<main id="main">
+<section class="page-head"><div class="wrap"><h1>Help articles</h1><p>Answers to the questions we're asked most. Can't find yours? Our support team is on chat and email around&nbsp;the&nbsp;clock.</p></div></section>
+<section class="body"><div class="wrap"><div class="articles"><article id="point-domain"><h2>Point your domain at us</h2><p>If your domain is registered elsewhere, change its nameservers to the two shown on the <strong>Domains</strong> page of the control panel. Changes usually take effect within an hour, and can take up to&nbsp;a&nbsp;day.</p></article><article id="email-setup"><h2>Set up email on a phone or computer</h2><p>Use your full email address as the username. Incoming mail uses IMAP on port 993 and outgoing mail uses port 465, both with SSL. The server name is shown next to each mailbox in the&nbsp;control&nbsp;panel.</p></article><article id="upload"><h2>Upload files with SFTP</h2><p>Create an SFTP user under <strong>Files</strong> in the control panel, then connect with any SFTP program on port 22. Your site's files live in the&nbsp;<code>public</code>&nbsp;folder.</p></article><article id="restore"><h2>Restore a backup</h2><p>Open <strong>Backups</strong>, pick a day, then restore the whole site, its database, or single files. A restore makes a fresh backup first, so you can always&nbsp;go&nbsp;back.</p></article><article id="certificates"><h2>Certificates and HTTPS</h2><p>Certificates are issued automatically once your domain points at us. To send every visitor to the HTTPS address, switch on <strong>Always use HTTPS</strong> in the&nbsp;site's&nbsp;settings.</p></article><article id="php"><h2>Change a site's PHP version</h2><p>Each site has its own PHP version under <strong>Settings</strong>. Try a new version on a staging copy first: older plugins and themes may&nbsp;need&nbsp;updates.</p></article></div></div></section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <div class="foot-about"><a class="brand" href="/"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="3" y="4" width="24" height="9" rx="2" fill="#f2a93b"/><rect x="3" y="17" width="24" height="9" rx="2" fill="#f2a93b"/><circle cx="8" cy="8.5" r="1.6" fill="#102a2e"/><circle cx="8" cy="21.5" r="1.6" fill="#102a2e"/><path d="M13 8.5h9M13 21.5h9" stroke="#102a2e" stroke-width="1.6"/></svg><span>{{site_name}}</span></a>
+        <p>Web hosting, email and domains for small businesses and the agencies that build&nbsp;their&nbsp;sites.</p></div>
+      <div><h2>Hosting</h2><ul><li><a href="/plans">Plans and prices</a></li><li><a href="/status">Service status</a></li><li><a href="/panel">Control panel</a></li></ul></div>
+      <div><h2>Support</h2><ul><li><a href="/help">Help articles</a></li><li><a href="/contact">Contact</a></li></ul></div>
+      <div><h2>Company</h2><ul><li><a href="/about">About</a></li><li><a href="/terms">Terms of service</a></li><li><a href="/privacy">Privacy</a></li></ul></div>
+    </div>
+    <p class="legal">&copy; {{year}} {{site_name}}. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>

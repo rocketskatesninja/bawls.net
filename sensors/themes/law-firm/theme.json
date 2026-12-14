@@ -1,0 +1,27 @@
+{
+    "name": "Law firm",
+    "description": "A small general-practice law firm, with a client portal sign-in. Takes the site's name.",
+    "generator": "bin/theme-kit",
+    "named": true,
+    "pages": {
+        "/": "index.html",
+        "/practice-areas": "practice-areas.html",
+        "/lawyers": "lawyers.html",
+        "/fees": "fees.html",
+        "/contact": "contact.html",
+        "/privacy": "privacy.html",
+        "/client-portal": "client-portal.html",
+        "/sitemap.xml": "sitemap.xml",
+        "/robots.txt": "robots.txt",
+        "/favicon.svg": "favicon.svg",
+        "/favicon.ico": "favicon.svg"
+    },
+    "flaky": [
+        "/fees"
+    ],
+    "logins": {
+        "/client-portal": "client-portal-failed.html"
+    },
+    "not_found": "404.html",
+    "unavailable": "503.html"
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patient portal | {{site_name}}</title>
+<meta name="description" content="Sign in to the {{site_name}} patient portal.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=ba35e16359">
+<script src="/assets/site.js?v=114aeaa3ae" defer></script>
+</head>
+<body class="portal">
+<div class="portal-head"><a class="brand" href="/"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#9b2c5e"/><path d="M10.5 9.5c2-1.2 3.6-.4 5.5.4 1.9-.8 3.5-1.6 5.5-.4 2.4 1.5 1.6 5.4.6 8.1-.7 1.9-1 5.4-2.6 5.4-1.5 0-1.4-3.8-3.5-3.8s-2 3.8-3.5 3.8c-1.6 0-1.9-3.5-2.6-5.4-1-2.7-1.8-6.6.6-8.1z" fill="#fff"/></svg><span>{{site_name}}</span></a></div>
+<main id="main">
+  <form class="portal-box" method="post" action="/patient-portal" data-demo>
+    <h1>Patient portal</h1>
+    <p class="sub">Forms, appointments, bills and messages.</p>
+    <p class="form-msg" role="alert" hidden>We couldn't sign you in. Check your email and password, or call the&nbsp;front&nbsp;desk.</p>
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" autocomplete="username" required>
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" autocomplete="current-password" required>
+    <button class="btn" type="submit">Sign in</button>
+    <p class="portal-help">No account yet? We'll send you an invitation when you book. Forgotten your password? Call&nbsp;<a class="nowrap" href="tel:+18885550124">1-888-555-0124</a>.</p>
+  </form>
+</main>
+<p class="portal-foot">In pain? Don't wait for a message: call <a class="nowrap" href="tel:+18885550124">1-888-555-0124</a>.</p>
+</body>
+</html>
