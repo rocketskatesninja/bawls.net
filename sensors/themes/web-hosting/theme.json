@@ -1,0 +1,29 @@
+{
+    "name": "Web hosting",
+    "description": "A small web host (hosting, email, domains), with a control panel sign-in and a status page. Takes the site's name.",
+    "generator": "bin/theme-kit",
+    "named": true,
+    "pages": {
+        "/": "index.html",
+        "/plans": "plans.html",
+        "/status": "status.html",
+        "/help": "help.html",
+        "/about": "about.html",
+        "/contact": "contact.html",
+        "/privacy": "privacy.html",
+        "/terms": "terms.html",
+        "/panel": "panel.html",
+        "/sitemap.xml": "sitemap.xml",
+        "/robots.txt": "robots.txt",
+        "/favicon.svg": "favicon.svg",
+        "/favicon.ico": "favicon.svg"
+    },
+    "flaky": [
+        "/status"
+    ],
+    "logins": {
+        "/panel": "panel-failed.html"
+    },
+    "not_found": "404.html",
+    "unavailable": "503.html"
+}

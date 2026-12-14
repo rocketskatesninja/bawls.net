@@ -1,0 +1,14 @@
+{
+    "name": "Web server",
+    "description": "A freshly installed web server's \"It works!\" page, with no site set up. Needs no name.",
+    "generator": "bin/theme-kit",
+    "named": false,
+    "pages": {
+        "/": "index.html",
+        "/index.html": "index.html"
+    },
+    "flaky": [],
+    "logins": {},
+    "not_found": "404.html",
+    "unavailable": "503.html"
+}

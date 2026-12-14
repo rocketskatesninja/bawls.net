@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Client portal | {{site_name}}</title>
+<meta name="description" content="Sign in to the {{site_name}} client portal.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=75c508f9ca">
+<script src="/assets/site.js?v=114aeaa3ae" defer></script>
+</head>
+<body>
+<main id="main" class="portal">
+  <div class="portal-side">
+    <a class="brand" href="/"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="7" fill="#2357d9"/><path d="M9 10.5h12M9 10.5 15 20M21 10.5 15 20" stroke="#fff" stroke-width="2" fill="none"/><circle cx="9" cy="10.5" r="3" fill="#fff"/><circle cx="21" cy="10.5" r="3" fill="#fff"/><circle cx="15" cy="20" r="3" fill="#fff"/></svg><span>{{site_name}}</span></a>
+    <div class="pitch"><h2>Requests, updates and reports in one place</h2>
+      <p>Log a request, follow it from first call to fix, and read your&nbsp;monthly&nbsp;report.</p></div>
+    <p>Something urgent? Call the help desk on <a class="nowrap" href="tel:+18005550148">1-800-555-0148</a>.</p>
+  </div>
+  <div class="portal-main">
+    <form method="post" action="/portal" data-demo>
+      <h1>Client portal</h1>
+      <p class="form-msg" role="alert">That email and password don't match a portal account. Check them and&nbsp;try&nbsp;again.</p>
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="username" required>
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" required>
+      <label class="check"><input type="checkbox" name="remember"> Keep me signed in on this computer</label>
+      <button class="btn" type="submit">Sign in</button>
+      <p class="portal-help">Forgotten your password, or need an account? Ask the help desk.</p>
+    </form>
+  </div>
+</main>
+</body>
+</html>

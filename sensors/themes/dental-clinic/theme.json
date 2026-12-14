@@ -1,0 +1,28 @@
+{
+    "name": "Dental clinic",
+    "description": "A family dental practice, with a patient portal sign-in. Takes the site's name.",
+    "generator": "bin/theme-kit",
+    "named": true,
+    "pages": {
+        "/": "index.html",
+        "/services": "services.html",
+        "/new-patients": "new-patients.html",
+        "/emergencies": "emergencies.html",
+        "/about": "about.html",
+        "/contact": "contact.html",
+        "/privacy": "privacy.html",
+        "/patient-portal": "patient-portal.html",
+        "/sitemap.xml": "sitemap.xml",
+        "/robots.txt": "robots.txt",
+        "/favicon.svg": "favicon.svg",
+        "/favicon.ico": "favicon.svg"
+    },
+    "flaky": [
+        "/new-patients"
+    ],
+    "logins": {
+        "/patient-portal": "patient-portal-failed.html"
+    },
+    "not_found": "404.html",
+    "unavailable": "503.html"
+}
