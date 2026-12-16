@@ -1,0 +1,28 @@
+{
+    "name": "Property management",
+    "description": "A residential property manager (homes for rent, residents, owners), with a resident and owner portal sign-in. Takes the site's name.",
+    "generator": "bin/theme-kit",
+    "named": true,
+    "pages": {
+        "/": "index.html",
+        "/properties": "properties.html",
+        "/residents": "residents.html",
+        "/owners": "owners.html",
+        "/about": "about.html",
+        "/contact": "contact.html",
+        "/privacy": "privacy.html",
+        "/portal": "portal.html",
+        "/sitemap.xml": "sitemap.xml",
+        "/robots.txt": "robots.txt",
+        "/favicon.svg": "favicon.svg",
+        "/favicon.ico": "favicon.svg"
+    },
+    "flaky": [
+        "/properties"
+    ],
+    "logins": {
+        "/portal": "portal-failed.html"
+    },
+    "not_found": "404.html",
+    "unavailable": "503.html"
+}

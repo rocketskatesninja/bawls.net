@@ -1,0 +1,30 @@
+{
+    "name": "Software company",
+    "description": "A small software company (asset tracking and maintenance), with a customer sign-in. Takes the site's name.",
+    "generator": "bin/theme-kit",
+    "named": true,
+    "pages": {
+        "/": "index.html",
+        "/product": "product.html",
+        "/pricing": "pricing.html",
+        "/security": "security.html",
+        "/help": "help.html",
+        "/about": "about.html",
+        "/contact": "contact.html",
+        "/privacy": "privacy.html",
+        "/terms": "terms.html",
+        "/signin": "signin.html",
+        "/sitemap.xml": "sitemap.xml",
+        "/robots.txt": "robots.txt",
+        "/favicon.svg": "favicon.svg",
+        "/favicon.ico": "favicon.svg"
+    },
+    "flaky": [
+        "/help"
+    ],
+    "logins": {
+        "/signin": "signin-failed.html"
+    },
+    "not_found": "404.html",
+    "unavailable": "503.html"
+}

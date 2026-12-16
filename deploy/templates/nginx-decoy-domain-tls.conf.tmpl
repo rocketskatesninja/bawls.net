@@ -1,0 +1,42 @@
+
+# HTTPS for the decoy domain(s), added once Let's Encrypt has issued the
+# certificate. certbot's timer renews it and reloads nginx.
+server {
+    listen 443 ssl;
+    listen [::]:443 ssl;
+    server_name {{DECOY_SERVER_NAMES}};
+    server_tokens off;
+
+    ssl_certificate     {{DECOY_CERT}};
+    ssl_certificate_key {{DECOY_KEY}};
+
+    location / {
+        proxy_pass http://127.0.0.1:{{DECOY_PORT}};
+        proxy_http_version 1.1;
+        proxy_set_header Host $http_host;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_set_header X-Bawls-Refused "";
+    }
+
+    # A request nginx itself refuses (a path that climbs above the root, such
+    # as /a/../../.env) never reaches a location. Its 400 page is the decoy's,
+    # which is handed the original request line, so the attempt is recorded and
+    # banned like any other. Asked for directly, this is just another path.
+    error_page 400 /__refused;
+    location = /__refused {
+        set $bawls_refused $request;
+        if ($request_uri ~ "^/__refused") { set $bawls_refused ""; }
+        proxy_pass http://127.0.0.1:{{DECOY_PORT}};
+        proxy_http_version 1.1;
+        proxy_set_header Host $http_host;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_set_header X-Bawls-Refused $bawls_refused;
+    }
+
+    # The decoy records every request itself, masked and with its own retention,
+    # so the web server keeps no second copy of visitors' requests.
+    access_log off;
+    error_log  /var/log/nginx/bawls_decoy_error.log;
+}
