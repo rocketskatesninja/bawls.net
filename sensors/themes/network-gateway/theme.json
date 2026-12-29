@@ -1,0 +1,19 @@
+{
+    "name": "Network gateway",
+    "description": "A network gateway's remote-access sign-in page, generic with no vendor's look. Needs no name.",
+    "generator": "bin/theme-kit",
+    "named": false,
+    "pages": {
+        "/": "index.html",
+        "/index.html": "index.html",
+        "/favicon.svg": "favicon.svg",
+        "/favicon.ico": "favicon.svg",
+        "/robots.txt": "robots.txt"
+    },
+    "flaky": [],
+    "logins": {
+        "/auth": "auth-failed.html"
+    },
+    "not_found": "404.html",
+    "unavailable": "503.html"
+}

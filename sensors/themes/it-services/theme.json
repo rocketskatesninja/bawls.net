@@ -1,0 +1,27 @@
+{
+    "name": "IT services",
+    "description": "A managed IT provider for small offices, with a client portal sign-in. Takes the site's name.",
+    "generator": "bin/theme-kit",
+    "named": true,
+    "pages": {
+        "/": "index.html",
+        "/services": "services.html",
+        "/support": "support.html",
+        "/about": "about.html",
+        "/contact": "contact.html",
+        "/privacy": "privacy.html",
+        "/portal": "portal.html",
+        "/sitemap.xml": "sitemap.xml",
+        "/robots.txt": "robots.txt",
+        "/favicon.svg": "favicon.svg",
+        "/favicon.ico": "favicon.svg"
+    },
+    "flaky": [
+        "/support"
+    ],
+    "logins": {
+        "/portal": "portal-failed.html"
+    },
+    "not_found": "404.html",
+    "unavailable": "503.html"
+}

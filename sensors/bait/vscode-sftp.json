@@ -1,0 +1,2 @@
+{ "name": "{{slug}} production", "host": "{{host}}", "protocol": "sftp",
+  "port": 22, "username": "deploy", "password": "{{deploy_password}}", "remotePath": "/var/www/{{slug}}" }

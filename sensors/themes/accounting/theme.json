@@ -1,0 +1,28 @@
+{
+    "name": "Accounting and tax",
+    "description": "A small accounting and tax practice, with a client document portal sign-in. Takes the site's name.",
+    "generator": "bin/theme-kit",
+    "named": true,
+    "pages": {
+        "/": "index.html",
+        "/services": "services.html",
+        "/checklist": "checklist.html",
+        "/fees": "fees.html",
+        "/about": "about.html",
+        "/contact": "contact.html",
+        "/privacy": "privacy.html",
+        "/secure-files": "secure-files.html",
+        "/sitemap.xml": "sitemap.xml",
+        "/robots.txt": "robots.txt",
+        "/favicon.svg": "favicon.svg",
+        "/favicon.ico": "favicon.svg"
+    },
+    "flaky": [
+        "/checklist"
+    ],
+    "logins": {
+        "/secure-files": "secure-files-failed.html"
+    },
+    "not_found": "404.html",
+    "unavailable": "503.html"
+}
